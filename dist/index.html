@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24718b">
+  <meta name="description" content="何を知りたい？からはじめる、小学生のための表とグラフづくり。調べる計画から、グラフ選び、読み取りまで。">
+  <title>グラフのたね｜しらべて、くらべて、見つけよう</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./core.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">ないようへ</a>
+  <header class="header">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>グラフのたね<small>しらべて、くらべて、見つけよう</small></span></div>
+    <div class="header-actions"><button class="quiet" id="load">つづきを ひらく</button><button class="quiet" id="teacher">先生へ</button></div>
+  </header>
+  <div class="shell">
+    <aside class="sidebar"><p class="eyebrow">がくしゅうの みちすじ</p><nav id="steps" aria-label="がくしゅうのステップ"></nav><div class="sidebar-note"><span class="note-mark" aria-hidden="true">?</span><p>「何をしりたい？」が<br>グラフづくりの はじまり。</p><small>いつでも もどって<br>考えなおせるよ。</small></div><button class="quiet save-button" id="save">とちゅうを ほぞん</button><button class="quiet" id="restart">はじめから</button></aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <footer class="footer">グラフのたね <span>じぶんで 考える。データで たしかめる。</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <section id="print-report" aria-label="いんさつする 学習シート"></section>
+  <input type="file" id="file-input" accept=".json,application/json" hidden>
+  <dialog id="teacher-dialog" aria-labelledby="teacher-title"><div class="dialog-content"><h2 id="teacher-title">先生へ</h2><p>「目的 → 計画 → データ → 表現 → 考察」の順で、児童が見通しを立てるためのツールです。</p><ul><li>基本は棒グラフ。折れ線・円・帯グラフは学習状況に合わせて扱ってください。</li><li>「おすすめ」は唯一の正解ではありません。何を伝えたいかを児童の言葉で説明することを大切にしています。</li><li>計画だけの印刷もできます。実際にデータを集めた後で続きに取り組めます。</li><li>この版は1系列・最大12項目に対応します。折れ線は等間隔の観測データを時刻順で入力します。不等間隔の場合は表で確認してください。</li><li>円・帯は、重複のない内訳ですべての項目がそろう場合に使います。元の数量から割合を計算します。</li><li>入力内容はサーバーに送信しません。「とちゅうを ほぞん」でJSONファイルに保存し、「つづきを ひらく」で復元できます。ページを閉じる前に保存してください。</li></ul><p class="muted">次期学習指導要領の確定内容への準拠を保証するものではありません。授業の目標と児童の既習事項に合わせてご活用ください。</p><form method="dialog"><button class="primary">とじる</button></form></div></dialog>
+  <noscript>このアプリを使うには、ブラウザーのJavaScriptを有効にしてください。</noscript>
+</body>
+</html>
